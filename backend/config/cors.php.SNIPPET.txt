@@ -1,0 +1,4 @@
+// Vérifiez config/cors.php si React tourne sur un autre port.
+// Dans allowed_origins, ajoutez votre origine Vite, par exemple:
+// 'allowed_origins' => ['http://localhost:5173'],
+// N'activez pas supports_credentials si vous utilisez les Bearer tokens Sanctum.
