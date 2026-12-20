@@ -1,31 +1,19 @@
 /vendor/
-node_modules/
-npm-debug.log
-yarn-error.log
-
-# Laravel 4 specific
-bootstrap/compiled.php
-app/storage/
-
-# Laravel 5 & Lumen specific
-public/storage
-public/hot
-
-# Laravel 5 & Lumen specific with changed public path
-public_html/storage
-public_html/hot
-
-storage/*.key
+/node_modules/
+**/node_modules/
+**/vendor/
 .env
-Homestead.yaml
-Homestead.json
-/.vagrant
+.env.*
+!.env.example
+!.env.example.additions.txt
+!.env.example
+*.sqlite
+*.sqlite3
+npm-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+/public/build
+**/public/storage
 .phpunit.result.cache
 /.phpunit.cache
-
-/public/build
-/storage/pail
-.env.backup
-.env.production
-.phpactor.json
-auth.json
